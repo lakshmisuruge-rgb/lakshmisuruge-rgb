@@ -13,4 +13,22 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+# Hi, I'm Lakshmi Prasanna 👋
+
+🎓 B.Tech Information Technology Student
+
+💻 Interested in Web Development
+
+🤖 Exploring AI and Automation
+
+📊 Learning Data Analytics
+
+🌱 Currently building projects and improving my skills.
+
+## Skills
+- Python
+- HTML
+- CSS
+- Java
+- n8n
+- GitHub
